@@ -1,4 +1,4 @@
-<h1 align="center">Merhaba, ben Hasan Hüseyin 👋</h1>
+<h1 align="center">Merhaba, ben Hasan Hüseyin </h1>
 <h3 align="center">Elektrik-Elektronik Mühendisliği öğrencisi · Yapay zekâ sistemleri ve mobil uygulama geliştirme</h3>
 
 <p align="center">
