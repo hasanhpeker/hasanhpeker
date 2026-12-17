@@ -70,10 +70,10 @@
 
 ---
 
-## 🏎️ Pit Stop
+## 📍 Ankara → Bursa
 
 <p align="center">
-  <img src="./f1-race.svg" alt="Arkasında renkli iz bırakan dört F1 arabasının döndüğü hareketli yarış pisti" width="100%">
+  <img src="./ankara-bursa.svg" alt="Gece gökyüzü altında Ankara silüetinden Uludağ'a uzanan yolda ilerleyen parlak bir nokta" width="100%">
 </p>
 
 <p align="center">⭐ Projelerime göz atmaktan ve iletişime geçmekten çekinme!</p>
